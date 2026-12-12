@@ -7,6 +7,9 @@
 - 编辑器：VS Code 
 
 ### 提交记录日志：
+- Dec 12,2026
+    - 【AC】luogu P2853 - 图+DFS
+    - 【AC】luogu P3916 - 反向建图降低时间复杂度
 - Dec 11,2026
     - 【笔记】学习**图的存储和遍历**
     - 【AC】luogu P5318 图 + DFS + BFS
