@@ -10,6 +10,8 @@
 - Dec 12,2026
     - 【AC】luogu P2853 - 图+DFS
     - 【AC】luogu P3916 - 反向建图降低时间复杂度
+    - 【笔记】学习**最小生成树 Kruskal**
+    - 【AC】luogu P3366 - 最小生成树，贪心思想
 - Dec 11,2026
     - 【笔记】学习**图的存储和遍历**
     - 【AC】luogu P5318 图 + DFS + BFS
